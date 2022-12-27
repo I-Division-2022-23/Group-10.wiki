@@ -20,7 +20,7 @@ Step 1: prepare a list of design objectives
 |1.|semiautomatic|
 |2.|light weight|
 
- Problem definition version 1.1:-
+##  Problem definition version 1.1:-
 Design a semi automatic machine we should be lightweight 
 and user friendly.
 
@@ -32,7 +32,7 @@ Step 2:Prepare list of design constraints
 |2.|machine should be less than 2kg|
 |3.|Size of the machine|
 
-Problem definition version 1.2:-
+## Problem definition version 1.2:-
 
 
 
@@ -41,7 +41,14 @@ Problem definition version 1.2:-
  2.4 IDENTIFY FUNCTIONS
 Step3:Prepare a list of design functions
 |SI.NO|FUNCTIONS|
-|1.|It
+|-----|---------|
+|1.|weight carrying capacity|
+|2.|path follower|
+|3.|bottle storage each for receiving and waste|
+|4.|battery life|
+|5.|vaccum cleaner|
+
+## problem definition version 1.3:-
 
 
 
