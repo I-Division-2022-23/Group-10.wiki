@@ -1,12 +1,7 @@
-|SL.NO|QUESTIONS|ANSWERS|OBJECTIVE/CONSTRAINT/FUNCTION|
-|-----|---------|-------|-----------------------------|
-|1.|Size of the machine|(Change) |Constraint|
-|2.|Weight of the machine|less than 2kg|Constraint|
-|3.|Automatic/Semi automatic|Semi automatic|Objective|
-|4.|Weight carrying capacity|(change)|Function|
-|5.|Moment|Path follower|Function|
-|6.|Cost|(3000-5000Rs)|Constraint|
-|7.|Battery life|(Change)|Function|
-|8.|Bottle storage|(two blocks each for recieving & waste)|Function|
-|9.|Machine should be travel friendly|(light weight)|objective|
-|10.| vaccum cleaner||function|
+# 1.1 INTRODUCTION OF THE TEAM
+|S.no  |Name  |Branch  |Hobbies  |Address  |Photo|
+ |------|------|--------|---------|---------|-----|
+ |1.|Srushti Kudturkar|Artificial Intelligence|Dance|Chidambar nagar 1st cross angol belgaum|<img src="https://user-images.githubusercontent.com/120098289/207212127-7ad18b11-1732-4945-9f87-58d499ddedb6.jpg" width="100" height="100">|
+ |2.|Rasika|Electrical & Electronics|Dance|Kacheri galli shahapur belgaum|<img src="https://user-images.githubusercontent.com/120098289/207212265-4b954cf7-4be2-4e57-ac83-6fff5de305a9.jpg" width="100" height="100">|
+ |3.|Omkar Basvekar|Computer science|Gaming|RC nagar|<img src="https://user-images.githubusercontent.com/120098289/207213176-76488388-9675-40e0-933f-ecf7d550ce81.jpg" width="100" height="100">|
+ |4.|Vaishnavi B|Electrical & Electronics|Dance|Khasbag belgaum|<img src="https://user-images.githubusercontent.com/120098289/207216461-7199daf9-e767-4606-bce9-3844632f4d26.png" width="100" height="150">|
