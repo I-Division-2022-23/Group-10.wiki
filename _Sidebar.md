@@ -11,18 +11,21 @@
 |8.|Bottle storage|(two blocks each for recieving & waste)|Function|
 |9.|Machine should be travel friendly|(light weight)|objective|
 |10.| vaccum cleaner||function|
-|11.|
+|11.|machine should be user friendly|yes|objective|
+|12.|speed|average|constraint|
 
 # 2.2 IDENTIFYING CLINTS OBJECTIVE
 Step 1: prepare a list of design objectives
 |SL.NO|OBJECTIVES|
 |-----|----------|
-|1.|semiautomatic|
-|2.|light weight|
+|1.| The machine should be semiautomatic|
+|2.|The machine should be light weight|
+|3.|The machine should be user friendly|
 
 ##  Problem definition version 1.1:-
-Design a semi automatic machine we should be lightweight 
-and user friendly.
+Design a semi automatic smart assistant ,which should be light weight 
+and should be environmental friendly and should maintain
+hygiene.
 
 # 2.3 IDENTIFY CONSTRAINTS
 Step 2:Prepare list of design constraints
@@ -30,13 +33,11 @@ Step 2:Prepare list of design constraints
 |-----|-----------|
 |1.|Cost be less than 5000|
 |2.|machine should be less than 2kg|
-|3.|Size of the machine|
+|3.|dimension 1.5ftX1.5ftX1.5ft|
 
 ## Problem definition version 1.2:-
-
-
-
-
+Design a semi automatic smart assistant ,which should be light weight and should be environmental friendly and should maintain
+hygiene.It should not exceed more than 2kg and should be minimum 1.5ft cubic feet and machine should not exceed more than 5000.
 
  2.4 IDENTIFY FUNCTIONS
 Step3:Prepare a list of design functions
@@ -49,6 +50,11 @@ Step3:Prepare a list of design functions
 |5.|vaccum cleaner|
 
 ## problem definition version 1.3:-
+Design a semi automatic smart assistant ,which should be light weight and should be environmental friendly and should maintain
+hygiene.It should not exceed more than 2kg and should be minimum 1.5ft cubic feet and machine should not exceed more than 5000.
+
+
+
 
 
 
