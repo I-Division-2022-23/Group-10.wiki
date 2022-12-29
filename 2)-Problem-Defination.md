@@ -51,7 +51,7 @@ Step3:Prepare a list of design functions
 ## problem definition version 1.3:-
 Design a semi automatic smart assistant ,which should be light weight and should be environmental friendly and should maintain
 hygiene.It should not exceed more than 2kg and should be minimum 1.5ft cubic feet and machine should not exceed more than 5000.
-are model is based on mainly path follower,which contains bottle storage each for receiving and bottle storage and also we going 
+are model is based on mainly path follower,which contains bottle storage each for receiving and waste and also we going 
 attach vaccum cleaner which maintains cleanliness .
 
 
