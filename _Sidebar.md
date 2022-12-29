@@ -43,11 +43,10 @@ hygiene.It should not exceed more than 2kg and should be minimum 1.5ft cubic fee
 Step3:Prepare a list of design functions
 |SI.NO|FUNCTIONS|
 |-----|---------|
-|1.|weight carrying capacity|
-|2.|path follower|
-|3.|bottle storage each for receiving and waste|
-|4.|battery life|
-|5.|vaccum cleaner|
+|1.|path follower|
+|2.|bottle storage each for receiving and waste|
+|3.|battery life|
+|4 .|vaccum cleaner|
 
 ## problem definition version 1.3:-
 Design a semi automatic smart assistant ,which should be light weight and should be environmental friendly and should maintain
