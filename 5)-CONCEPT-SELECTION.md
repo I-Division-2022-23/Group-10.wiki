@@ -1,4 +1,4 @@
-#6)CONCEPT SELECTION
+#CONCEPT SELECTION
 <html>
 <body>
 <!--StartFragment-->
@@ -15,6 +15,9 @@ Space | 7 | 0 | ++ | - | + |Datum
 Score(+) |  36 | 9 | 22 | 19 | 12|0
 Score(-) | 0  | -11 | -18 | -12 |-24 |0
 Total |  36 | -2 | 4 | 7 | -12|0|
+
+## Final Project
+
 
 
 
