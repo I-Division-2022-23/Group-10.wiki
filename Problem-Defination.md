@@ -1,4 +1,4 @@
-# 2.1 PROBLEM DEFINATION
+# 2.1 PROBLEM DEFINATION.
 |SL.NO|QUESTIONS|ANSWERS|OBJECTIVE/CONSTRAINT/FUNCTION|
 |-----|---------|-------|-----------------------------|
 |1.|Size of the machine|(Change)|Constraint|
