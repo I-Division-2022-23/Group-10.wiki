@@ -1,21 +1,19 @@
 # 2.1 PROBLEM DEFINATION.
 |SL.NO|QUESTIONS|ANSWERS|OBJECTIVE/CONSTRAINT/FUNCTION|
-|-----|---------|-------|-----------------------------|
-|1.|Size of the machine|(Change)|Constraint|
-|2.|Weight of the machine|less than 2kg|Constraint|
-|3.|Automatic/Semi automatic|Semi automatic|Objective|
-|4.|Weight carrying capacity|(change)|Function|
-|5.|Moment|Path follower|Function|
-|6.|Cost|(3000-5000Rs)|Constraint|
-|7.|Battery life|(Change)|Function|
-|8.|Bottle storage|(two blocks each for recieving & waste)|Function|
-|9.|Machine should be travel friendly|(light weight)|objective|
-|10.| vaccum cleaner||function|
-|11.|machine should be user friendly|yes|objective|
-|12.|speed|average|constraint|
+|--|----------------------------------------|--------|-------------------|
+|1.| What should be the size of the machine?|Dimension=1.5ft |Constraint|
+|2.|What weight should the machine carry?|less than 2kg or 2.5kg|Constraint|
+|3.|Is the machine automatic or Semiautomatic?|The machine is semi automatic|Objective|
+|4.|What is the movement of the machine?|The machine should follow the path (path follower)|Function|
+|5.|What is the cost of the machine?|(3000-5000Rs)|Constraint|
+|6.|How much batery life should the machine consists?|3-5 hours|Function|
+|7|How much storage should the machine contain?|(two blocks each for recieving & waste)|Function|
+|9.|
+|10.| Is the machine user friendly?|Yes the machine is user friendly|objective|
+|11.|What is the speed of the machine?|Average|constraint|
 
-# 2.2 IDENTIFYING CLINTS OBJECTIVE
-Step 1: prepare a list of design objectives
+# 2.2 IDENTIFYING CLIENT'S OBJECTIVE:
+Step 1: Prepare a list of design objectives:-
 |SL.NO|OBJECTIVES|
 |-----|----------|
 |1.| The machine should be semiautomatic|
@@ -27,7 +25,7 @@ Design a semi automatic smart assistant ,which should be light weight
 and should be environmental friendly and should maintain
 hygiene.
 
-# 2.3 IDENTIFY CONSTRAINTS
+# 2.3 IDENTIFY CONSTRAINTS:-
 Step 2:Prepare list of design constraints
 |SI.NO|CONSTRAINTS|
 |-----|-----------|
