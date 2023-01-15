@@ -31,9 +31,9 @@ Total |  36 | -2 | 4 | 7 | -12|0|
 
 SUB-SYSTEM 1 | SUB-SYSTEM 2 | SUB-SYSTEM 3
 -- | -- | --
-Data interaction | No | No
-Spatial interaction | Yes | No
-Energy interaction | Yes | Yes
+Data interaction |  | 
+Spatial interaction |  | 
+Energy interaction |  | 
 
 <!--EndFragment-->
 </body>
@@ -42,11 +42,11 @@ Energy interaction | Yes | Yes
 <body>
 <!--StartFragment-->
 
-SUB-SYSTEM 2 | SUB-SYSTEM 1 | SUB-SYSTEM 3
+SUB-SYSTEM 1 | SUB-SYSTEM 2 | SUB-SYSTEM 3
 -- | -- | --
-Data interaction | No | Yes
-Spatial interaction | No | No
-Energy interaction | Yes | Yes
+Data interaction |  | 
+Spatial interaction |  | 
+Energy interaction |  | 
 
 <!--EndFragment-->
 </body>
@@ -56,11 +56,11 @@ Energy interaction | Yes | Yes
 <body>
 <!--StartFragment-->
 
-SUB-SYSTEM 3 | SUB-SYSTEM 2 | SUB-SYSTEM 1
+SUB-SYSTEM 1 | SUB-SYSTEM 2 | SUB-SYSTEM 3
 -- | -- | --
-Data interaction | No | No
-Spatial interaction | No | Yes
-Energy interaction | No | No
+Data interaction |  | 
+Spatial interaction | | 
+Energy interaction |  | 
 
 <!--EndFragment-->
 </body>
