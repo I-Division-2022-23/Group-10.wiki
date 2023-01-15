@@ -16,8 +16,8 @@
 |Sr.no | Function | Means1 | Means2 | Means3|
 |-- | -- | -- | -- | -- |
 |1. | Transport | Wheel <img src="https://i5.walmartimages.com/asr/e626dd03-63ba-4c61-b712-3f0235bfd381.f48328d9c15a84d1ae345803f0cb3294.jpeg" width=50 height=50>| Belt driven <img src="https://tse2.mm.bing.net/th?id=OIP.uAMRs58jfwARvsrYq0M8JQHaFj&pid=Api&P=0" width=50 height=50>| Path follower <img src="https://tse2.mm.bing.net/th?id=OIP.FdkhOOFkhkwQoZK42YSDxgHaFj&pid=Api&P=0" width="50" height="50">|
-|2. | Items Carried | Beverages|<img src="https://tse2.mm.bing.net/th?id=OIP.7dqzoszy_IlBCnkvLr03RQHaHa&pid=Api&P=0" width=50 height=50>|Misc Items<img  src="https://user-images.githubusercontent.com/120402720/209930337-ac07bbdb-8439-41a2-b401-6794cbd774e0.jpg" width="50" height="50">|
-|3. | Cleaning | Vaccum | Moppping|
+|2. | Items Carried | Beverages <img src="https://tse2.mm.bing.net/th?id=OIP.7dqzoszy_IlBCnkvLr03RQHaHa&pid=Api&P=0" width="50" height="50">|Misc Items<img  src="https://user-images.githubusercontent.com/120402720/209930337-ac07bbdb-8439-41a2-b401-6794cbd774e0.jpg" width="50" height="50">|
+|3. | Cleaning | Vaccum <img src="https://user-images.githubusercontent.com/120402720/212545641-e90a20bb-4943-4410-9c17-ce6c7649b478.jpg" width="50" height="50"> |Moppping <img src="https://user-images.githubusercontent.com/120402720/212545659-77bb5ab0-aa79-4ed6-9b3c-ede2517e2dba.jpg" width="50" height="50">|
 |4. | Materials | Metal | Wood | Plastic|
 |5. | Indication | Overload | Destination | Obstacle Detection |
 |6. | Arduino | Arduino mega 2560 | Arduino Uno | Arduino nano|
