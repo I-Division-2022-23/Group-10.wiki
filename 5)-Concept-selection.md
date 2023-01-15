@@ -65,3 +65,17 @@ Energy interaction |  |
 <!--EndFragment-->
 </body>
 </html>
+
+<html>
+<body>
+<!--StartFragment-->
+
+SUB-SYSTEM 1 | SUB-SYSTEM 2 | SUB-SYSTEM 3
+-- | -- | --
+Data interaction |  | 
+Spatial interaction |  | 
+Energy interaction |  | 
+
+<!--EndFragment-->
+</body>
+</html>
