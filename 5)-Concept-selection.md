@@ -25,7 +25,19 @@ Total |  36 | -2 | 4 | 7 | -12|0|
 
 <img src="https://user-images.githubusercontent.com/120098289/209926186-57c43cff-24a0-41e4-8187-a0967cd2b212.jpg" width="800">
 
+<html>
+<body>
+<!--StartFragment--><h1 style="box-sizing: border-box; font-size: 2em; margin: 24px 0px 16px; font-weight: var(--base-text-weight-semibold, 600); line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid var(--color-border-muted); color: rgb(201, 209, 217); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">5.4 Interaction table</h1>
 
+SUB-SYSTEM 1 | SUB-SYSTEM 2 | SUB-SYSTEM 3
+-- | -- | --
+Data interaction | No | No
+Spatial interaction | Yes | No
+Energy interaction | Yes | Yes
+
+<!--EndFragment-->
+</body>
+</html>
 
 
 
