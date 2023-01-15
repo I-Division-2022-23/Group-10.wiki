@@ -52,4 +52,16 @@ Energy interaction | Yes | Yes
 </body>
 </html>
 
+<html>
+<body>
+<!--StartFragment-->
 
+SUB-SYSTEM 3 | SUB-SYSTEM 2 | SUB-SYSTEM 1
+-- | -- | --
+Data interaction | No | No
+Spatial interaction | No | Yes
+Energy interaction | No | No
+
+<!--EndFragment-->
+</body>
+</html>
