@@ -1,7 +1,7 @@
 CONCEPT DESIGNS
 |S.no  |Name  |Design|
  |------|------|--------|
- |1.|Srushti Kudturkar| <img src="https://user-images.githubusercontent.com/120098289/209925363-6e932d95-1c1b-4eb7-99a4-1e900f33116f.jpg" width="800">|
- |2.|Rasika|<img src="https://user-images.githubusercontent.com/120098289/209925935-7b9349e8-a768-422c-b4cb-695fdd161477.jpg" width="800">|
+ |1.|Srushti Kudturkar|<img src="https://user-images.githubusercontent.com/120371232/212627595-aa49922c-3cc1-4dc0-b8d5-43166c02978c.png" width="800">|
+ |2.|Rasika|<img src="https://user-images.githubusercontent.com/120371232/212628536-01edca52-72b0-407c-988b-3b9f8d3441a5.png" width="800">|
  |3.|Omkar Basvekar|<img src="https://user-images.githubusercontent.com/120098289/209925841-e379d45b-0349-4e13-9cab-e0584590229c.JPG" width="800">|
- |4.|Vaishnavi B|<img src="https://user-images.githubusercontent.com/120098289/209926186-57c43cff-24a0-41e4-8187-a0967cd2b212.jpg" width="800">|
+ |4.|VaishnaviB|<img src="https://user-images.githubusercontent.com/120371232/212626965-42db766b-02b7-4550-8220-27bbc5aee626.png" width="800">|
