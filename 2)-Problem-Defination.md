@@ -24,10 +24,8 @@ Step 1: Prepare a list of design objectives:-
 |3.|The machine should be user friendly|
 
 ##  Problem definition version 1.1:-
-Design a semi automatic smart assistant ,which should be light weight 
-and should be environmental friendly and should maintain
-hygiene.
-
+Design a semi automatic smart assistant to carry out the daily office work of providing necessary office materials from one place to another i.e. to carry the beverages and vacuum the floor ,which should be light weight and should be environmental friendly and should maintain hygiene.
+ 
 # 2.3 IDENTIFY CONSTRAINTS:-
 Step 2:Prepare list of design constraints
 |SI.NO|CONSTRAINTS|
@@ -37,8 +35,7 @@ Step 2:Prepare list of design constraints
 |3.|Dimension 1.5ftX0.5ftX1.5ft|
 
 ## Problem definition version 1.2:-
-Design a semi automatic smart assistant ,which should be light weight and should be environmental friendly and should maintain
-hygiene.It should not exceed more than 2kg and should be minimum 1.5ft cubic feet and machine should not exceed more than 5000.
+Design a semi automatic smart assistant to carry out the daily office work of providing necessary office materials from one place to another i.e. to carry the beverages and vacuum the floor ,which should be light weight and should be environmental friendly and should maintain hygiene .It should not exceed more than 2kg and should be minimum 1.5ft cubic feet and machine should not exceed more than 5000.
 
  2.4 IDENTIFY FUNCTIONS
 Step3:Prepare a list of design functions
@@ -50,10 +47,7 @@ Step3:Prepare a list of design functions
 |4.|Vacuum cleaner|
 
 ## Problem definition version 1.3:-
-Design a semi automatic smart assistant ,which should be light weight and should be environmental friendly and should maintain
-hygiene.It should not exceed more than 2kg and should be minimum 1.5ft cubic feet and machine should not exceed more than 5000.
-are model is based on mainly path follower,which contains bottle storage each for receiving and waste and also we going 
-attach vaccum cleaner which maintains cleanliness .
+Design a semi automatic smart assistant to carry out the daily office work of providing necessary office materials from one place to another i.e. to carry the beverages and vacuum the floor ,which should be light weight and should be environmental friendly and should maintain hygiene .It should not exceed more than 2kg and should be minimum 1.5ft cubic feet and machine should not exceed more than 5000.are model is based on mainly path follower, which contains bottle storage each for receiving and waste and also we going attach vacuum cleaner which maintains cleanliness .
 
 
 
