@@ -66,12 +66,3 @@ Material interaction |  |
 <body>
 <!--StartFragment-->
 
-SUB-SYSTEM 1 | SUB-SYSTEM 2 | SUB-SYSTEM 3
--- | -- | --
-Data interaction |  | 
-Spatial interaction |  | 
-Material interaction |  | 
-
-<!--EndFragment-->
-</body>
-</html>
