@@ -1,6 +1,6 @@
 # 2. PROBLEM DEFINATION.
 ## NEED STATEMENT:
-A company situated in belagavi requires a smart assistant to carry out beverages and alternatively clean the floor with vacuum cleaner while travelling from one place to another.
+A company situated in belagavi requires a smart assistant to carry out the daily office work of providing necessary office materials from one place to another.
 #  2.1 QUESTIONS AND ANSWERS:
 |SL.NO|QUESTIONS|ANSWERS|OBJECTIVE/CONSTRAINT/FUNCTION|
 |--|----------------------------------------|--------|-------------------|
