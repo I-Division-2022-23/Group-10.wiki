@@ -8,7 +8,7 @@
 |5|Vaccum cleaner|
 
 ## 2.2 Function Tree
-<img src ="https://github.com/I-Division-2022-23/Group-10/blob/main/Blank%20diagram.jpeg?raw=true" width=500 height=500>
+<img src ="https://user-images.githubusercontent.com/120402720/213428491-6e24ec32-12ee-4896-96cd-b0654aaa5404.jpg" width=500 height=500>
 
 ## 2.3 Morphological Chart
 
