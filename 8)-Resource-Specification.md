@@ -41,7 +41,7 @@ Toruqe = F*r(radius of the wheels)
 Torque= 72.74*0.0525
 Torque = 3.8Ncm
 Torque = 3.8 * 1.5 
-Torque = 5.7/0.098=5.8
+Torque = 5.7/0.098=5.8 kgcm
 
 The DC motor is 30rpm
 
