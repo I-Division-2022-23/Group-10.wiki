@@ -38,7 +38,7 @@ Material interaction | YES | YES
 <body>
 <!--StartFragment-->
 
-INDICATION | Cleaning | TRANSPORT
+INDICATION | CLEANING | TRANSPORT
 -- | -- | --
 Data interaction | YES | NO
 Spatial interaction | YES |YES 
