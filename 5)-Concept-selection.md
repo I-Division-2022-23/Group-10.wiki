@@ -25,7 +25,7 @@
 <body>
 <!--StartFragment--><h1 style="box-sizing: border-box; font-size: 2em; margin: 24px 0px 16px; font-weight: var(--base-text-weight-semibold, 600); line-height: 1.25; padding-bottom: 0.3em; border-bottom: 1px solid var(--color-border-muted); color: rgb(201, 209, 217); font-family: -apple-system, BlinkMacSystemFont, &quot;Segoe UI&quot;, &quot;Noto Sans&quot;, Helvetica, Arial, sans-serif, &quot;Apple Color Emoji&quot;, &quot;Segoe UI Emoji&quot;; font-style: normal; font-variant-ligatures: normal; font-variant-caps: normal; letter-spacing: normal; orphans: 2; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: 2; word-spacing: 0px; -webkit-text-stroke-width: 0px; background-color: rgb(13, 17, 23); text-decoration-thickness: initial; text-decoration-style: initial; text-decoration-color: initial;">5.4 Interaction table</h1>
 
-CLEANING | SUB-SYSTEM 2 | SUB-SYSTEM 3
+CLEANING |INDICATION | TRANSPORT
 -- | -- | --
 Data interaction |NO  | NO
 Spatial interaction | NO | NO
@@ -38,7 +38,7 @@ Material interaction | YES | YES
 <body>
 <!--StartFragment-->
 
-INDICATION | SUB-SYSTEM 1 | SUB-SYSTEM 3
+INDICATION | Cleaning | TRANSPORT
 -- | -- | --
 Data interaction | YES | NO
 Spatial interaction | YES |YES 
@@ -52,7 +52,7 @@ Material interaction | NO | NO
 <body>
 <!--StartFragment-->
 
-TRANSPORT | SUB-SYSTEM 2 | SUB-SYSTEM 1
+TRANSPORT | INDICATION | CLEANING
 -- | -- | --
 Data interaction |NO  | YES
 Spatial interaction |YES |YES 
